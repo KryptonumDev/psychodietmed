@@ -83,7 +83,7 @@ export default function Specialists({ data, title = 'Wybierz specjalistę' }) {
         modules={[A11y]}
         className={styles.wrapper}
         spaceBetween={16}
-        slidesPerView={1}
+        slidesPerView={1.15}
         breakpoints={{
           1140: {
             slidesPerView: 2.5,
